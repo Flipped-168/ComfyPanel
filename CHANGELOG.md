@@ -2,6 +2,22 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2.6.4] - 2026-12-13
+
+ComfyPanel v2.6.4
+
+• Nano Banana 3 Support:
+  - Integrated `gemini-nano-banana-3` (default model, `Auto`–`8K` resolution, `Background`, `Task`) with automatic selection mask injection across NanoBanana, BizyAir, and RunningHub.
+
+• RunningHub ModelZoo & Startup Optimization:
+  - Optimized ModelZoo loading and startup network sync, and fixed OpenAPI v2 parameter mapping (`imageUrls`, `maskUrl`, `enableImageSearch`).
+
+• Nano Banana 3 支持：
+  - 接入 `gemini-nano-banana-3`（设为默认模型，支持 `Auto`–`8K` 分辨率、`Background` 与 `Task` 参数），并打通 NanoBanana、BizyAir 与 RunningHub 的选区自动遮罩提交。
+
+• RunningHub ModelZoo 与启动优化：
+  - 优化了 ModelZoo 加载及启动网络同步逻辑，并修复了 OpenAPI v2 下 `imageUrls`、`maskUrl` 与 `enableImageSearch` 的参数映射问题。
+
 ## [2.6.3] - 2026-12-12
 
 ComfyPanel v2.6.3
